@@ -1,0 +1,6 @@
+- Replace the starter screen.
+- Add the three KPI cards.
+- Add service and date filters.
+- Add the search deterioration banner.
+- Add a responsive service table.
+- Use native formatting APIs for compact numbers, percentages, dates, and USD.

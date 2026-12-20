@@ -1,0 +1,6 @@
+- Copy or make the dataset accessible to the web app.
+- Create a pure normalization function.
+- Remove exact duplicates.
+- repair the Payments-API record.
+- Convert invalid cost and latency values to null.
+- Create reusable filtering and aggregation functions.

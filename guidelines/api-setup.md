@@ -1,0 +1,4 @@
+- Add the /api/usage route.
+- Validate service and date parameters.
+- Return summary, per-service rows, daily values, insight, and cleanup metadata.
+- Exercise the endpoint with all-data and single-service requests
